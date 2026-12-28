@@ -1,0 +1,9 @@
+statics/scratch/
+.DS_Store
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+.env
