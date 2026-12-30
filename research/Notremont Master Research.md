@@ -10,7 +10,7 @@ Customer and competitor research for the launch. 30 December 2026. US first, the
 - **"How often will I use it?" is a real objection.** Luxury duffel owners admit theirs sits at home. Lead with gym, work, class and weekends in one bag, and use travel as one reason among several.
 - **"Duffel" is a safe word and "man bag" is not.** Men get mocked for purses, but duffels are linked to sport and the military.
 - **Big logos put many people off.** They read as fake, dated or trying too hard. A recognisable pattern with a small brand mark is the better route.
-- **People resent paying for plastic.** The most-liked complaints about LV and Goyard are about coated canvas at a high price. Shiny PU on a $150 bag invites the same comment.
+- **People resent paying for plastic.** The most-liked complaints about LV and Goyard are about coated canvas at a high price. The Ascent is leather, so name the material plainly and show it up close.
 - **Show it worn.** Shoppers complain that bag reviews never show the bag on a person.
 
 All 412 quotes are in the [VOC quote bank](https://claude.ai/artifact/6aVC1rjW1ZmzgmYbMEQUz1). Quotes below are copied word for word, and each one links to its source.
@@ -142,7 +142,7 @@ In rough order of how often it comes up. This is my read of the comments, not a 
 | **Priority** | **Change or check** | **Why** |
 | --- | --- | --- |
 | Must fix | Structured base and sides so it stands when half full | Our samples slump when empty, and shape is the most repeated quality comment |
-| Must fix | Matte handles and trim | Shiny PU looks cheap next to complaints about vinyl and plastic |
+| Must show | Close-ups of the leather body, handles and trim | Buyers complain about paying for vinyl and plastic, so the leather has to be visible on camera |
 | Must fix | Line up the pattern across the zip and panels | A pattern cut badly at the zip is visible in the first product photo |
 | Must check | Reverse image search the pattern and shape | If the same bag is on Temu, buyers will find it and say so |
 | Must check | Zip brand, handle and strap strength under a full load | Zips and handles are named in failures |
@@ -177,7 +177,7 @@ These are findings from comments. The visual reference board itself is not built
 | Duffel, gym bag, weekender, everyday bag | Purse, man bag, murse, tote |
 | Clean, unique, stands out, put together, holds its shape | Luxury quality, same as LV, dupe, alpha, elite |
 | In stock, ships on this date, easy returns | Last chance or countdowns that restart |
-| The real material name | Leather, unless it is leather |
+| Leather, the real material (confirmed with the supplier) | PU, vegan leather, faux leather |
 
 Slang such as "hard", "fire" and "copped" belongs in creator videos and comments. In brand copy it will date quickly.
 
