@@ -1,0 +1,49 @@
+# The Sceptic's Unboxing: working doc
+
+Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 (see `research/ARNTREAL Top 30 Winning Ads and What We Make.md`). The final file name needs an Execution ID: `{Execution ID}_{format}_{DDMM}`.
+
+**Concept:** A buyer unboxes a designer-looking bag and stacks up its details before revealing the price. He admits he expected it to feel cheap and says holding it proved him wrong. Then buy one, get one free makes it an easy yes.
+
+## Status
+
+| Stage | Status |
+|---|---|
+| Concept | Locked |
+| Hooks | Locked, 30/12/2026 |
+| Body | Beat-by-beat optimisation in progress |
+| Production check | Not started |
+
+## Locked hooks (0.0–4.0s)
+
+1. I bought an affordable designer duffel online in 2027, and it's fucking awesome.
+2. I bought an affordable designer gym bag online in 2027, and it's fucking awesome.
+3. I finally bought an affordable designer duffel online, and it's fucking awesome.
+
+## Body: current draft (before optimisation)
+
+| Time | Beat | Voiceover | On screen |
+|---|---|---|---|
+| 4.0–5.4 | 2 Value stack | It looks like a designer print, | Hand lifts the bag out of the packaging we ship it in |
+| 5.4–7.3 | 2 | but up close it's actually leather | Hand runs across the body, close enough to see the leather |
+| 7.3–8.5 | 2 | with a metal zip | Extreme close-up of the metal zip pull and strap clips |
+| 8.5–10.1 | 2 | and leather handles and a clip-on strap. | Hand lifts the bag by its shoulder strap, swinging |
+| 10.1–11.3 | 3 Price drop | for like a hundred and eighty bucks. | Hand in a cream knit sleeve grips the leather handles |
+| 11.3–12.8 | 4 Confessed objection | At first, I thought it'd feel cheap | Hand lifts the bag off the bed |
+| 12.8–13.8 | 4 | because of the price, but the moment | Hand runs along the zip |
+| 13.8–15.8 | 5 The turn | I held it, I finally understood why | Well-dressed guy swings it onto his shoulder outside a city shopfront |
+| 15.8–17.3 | 5 | these bags are all over my feed. | Same guy, the bag on his shoulder, turning |
+| 17.3–19.8 | 6 Sensory proof | The leather feels solid, it holds its shape, | The bag standing up on its own on the bed, then the handle in an open palm |
+| 19.8–22.9 | 6 | and somehow it looks expensive without wrecking your wallet. | The bag in an open car boot beside a suitcase, then a close-up |
+| 22.9–25.2 | 7 The enemy | Honestly, man, gym bags nowadays either cost way | Hand lifts the bag from the bed (wider shot) |
+| 25.2–26.9 | 7 | too much, or they all look the same. | Black-and-white inset clips of plain gym bags, no logos |
+| 26.9–29.7 | 8 Emotional payoff | But this, this actually made buying a bag fun again. | Warm light leak, hands unzip it: gym clothes, wash bag, sunglasses |
+| 29.7–30.9 | 9 Offer | And for the launch, | Two colourways side by side on the bed |
+| 30.9–32.6 | 9 | they're doing a huge offer. | Top-down shot of every colourway we stock on concrete |
+| 32.6–36.1 | 9 | If you buy a bag, you get a second bag completely for free. | Slow pans across the bags |
+| 36.1–37.7 | 10 Sign-off | Yeah, this is Notremont. | Final pan |
+
+## Checks before production
+
+- The voiceover must be someone who has actually held the bag. First-person lines have to be true for the person saying them.
+- Only show packaging, hardware colour and colourways that we actually ship.
+- No countdowns. The offer has no deadline in the script.
