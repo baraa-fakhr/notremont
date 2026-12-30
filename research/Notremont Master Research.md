@@ -1,6 +1,6 @@
 # Notremont master research: Ascent Duffel Bag
 
-Customer and competitor research for the launch. 30 December 2026. US first, then Canada and Australia. Working price about US$150.
+Customer and competitor research for the launch. 30 December 2026. US first, then Canada and Australia. Price US$180, with buy one, get one free: two bags for $180.
 
 ## What we found
 
@@ -76,7 +76,7 @@ Good for language, objections and ARNTREAL's weaknesses. Weaker for exact age, c
 | --- | --- | --- |
 | Is it a scam? | "i wanna get it , i feel like ima get scammed" ([3 likes, YouTube](https://www.youtube.com/watch?v=wF6vEBYHE-E&lc=Ugwr6GE-NvpE-JkxRDF4AaABAg)) "Can anyone send me a picture of it in real life?" ([25 likes, Instagram](https://www.instagram.com/p/DgH4atwMIJ6/c/18106422440396991/)) | Real stock, a ship date shown before checkout, a clear returns page, and customer video of the bag arriving |
 | How often will I use it? | "I’ve had the keepall 45 for two years now and in that time I’ve used it 3 times" ([5 likes, YouTube](https://www.youtube.com/watch?v=WoLZKPCeEJc&lc=Ugw2gpeIk8eeITGpk-R4AaABAg)) "For what else can i use that bag if im not travelling?" ([Instagram](https://www.instagram.com/p/DgH4atwMIJ6/c/17985187121918135/)) "For what should I use this bag? For Sports its to luxury and expensive and it's seems pretty big for a daily use" ([Instagram](https://www.instagram.com/p/DgH4atwMIJ6/c/17917290912595326/)) | Show an ordinary week: gym, work, class, a night away |
-| Is it worth $150? | "If you are paying 100+ it better be something like leather or have elaborate craftmanship" ([24 likes, Reddit](https://www.reddit.com/r/gymsnark/comments/1xfalmj/comment/19rncfvxygwle/)) "lol $184.95 for a backpack you can get off amazon for $27.99" ([84 likes, Reddit](https://www.reddit.com/r/gymsnark/comments/1xfalmj/comment/19rnau9p1vnr4/)) | Close-ups of fabric, zip, handles and stitching, with materials named honestly |
+| Is it worth $180? | "If you are paying 100+ it better be something like leather or have elaborate craftmanship" ([24 likes, Reddit](https://www.reddit.com/r/gymsnark/comments/1xfalmj/comment/19rncfvxygwle/)) "lol $184.95 for a backpack you can get off amazon for $27.99" ([84 likes, Reddit](https://www.reddit.com/r/gymsnark/comments/1xfalmj/comment/19rnau9p1vnr4/)) | Close-ups of fabric, zip, handles and stitching, with materials named honestly |
 | Is it just a generic bag? | "Guys save your money these "wolf" bags are $20 on temu!" ([YouTube](https://www.youtube.com/watch?v=hHnY-TrsG2I&lc=Ugy0CHbqFQc6Ayvz1u14AaABAg)) | A pattern that is ours, plus design process footage. Run an image search on every sample first |
 | Will it look like a purse? | "It was for a man but looked like a women's purse." ([1★, Trustpilot](https://www.trustpilot.com/review/arntreal.com#6b2f2a5509b2551f8fe40951)) | Show it on men, over the shoulder and in hand, in gym and travel settings |
 | Is it too flashy? | "I love this monogram but the attention aspect of it scares me." ([32 likes, YouTube](https://www.youtube.com/watch?v=WoLZKPCeEJc&lc=Ugxuk53H97Rlv0pZvid4AaABAg)) | Tonal colours, no large logo |
@@ -141,7 +141,7 @@ In rough order of how often it comes up. This is my read of the comments, not a 
 
 | **Priority** | **Change or check** | **Why** |
 | --- | --- | --- |
-| Must fix | Structured base and sides so it stands when half full | Our samples slump when empty, and shape is the most repeated quality comment |
+| Must show | The bag standing on its own, empty and full | The improved version holds its shape, and shape is the most repeated quality comment |
 | Must show | Close-ups of the leather body, handles and trim | Buyers complain about paying for vinyl and plastic, so the leather has to be visible on camera |
 | Must fix | Line up the pattern across the zip and panels | A pattern cut badly at the zip is visible in the first product photo |
 | Must check | Reverse image search the pattern and shape | If the same bag is on Temu, buyers will find it and say so |
@@ -243,7 +243,7 @@ Each hook is a draft. Use a claim only once the product and the operation make i
 - I stopped buying replicas after this.
 - You do not need someone else's initials on your bag.
 - Not a dupe. Not a logo. Our own pattern.
-- What $150 looks like when you are not paying for a name.
+- What $180 looks like when you are not paying for a name.
 
 ### 5. Honest bag test
 
@@ -281,7 +281,7 @@ Hooks written in the first person, such as "I stopped buying replicas", must com
 
 | **Question** | **Cheapest way to answer it** |
 | --- | --- |
-| Will US men aged 18 to 28 pay $150 for our design? | Run the same ad to pages at two prices, or a small in-stock test |
+| Will US men aged 18 to 28 pay $180 for our design? | Run the same ad to pages at two prices, or a small in-stock test |
 | Which pattern and colour wins? | Show sample photos side by side to 20 to 30 men in the target group, without saying which is ours |
 | Does weekly use beat outfit appeal as the lead message? | Test concepts 1 and 2 with the same budget and product page |
 | Is woven worth the extra cost and time? | Hold a printed and a woven sample next to each other and ask people to guess the price |

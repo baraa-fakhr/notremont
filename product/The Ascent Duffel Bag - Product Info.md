@@ -26,6 +26,10 @@ The Ascent is the duffel you grab when you don't want to think about it. A clean
 - **One bag for every trip.** Sized for the gym, an overnight stay, a weekend away or a longer trip.
 - **Easy to care for.** Wipe it clean with a soft, damp cloth.
 
+**Price and offer**
+
+US$180. Buy one, get one free, so two bags cost $180.
+
 **Size**
 
 19 in long × 10.5 in tall × 8 in deep (48 × 27 × 20 cm).
@@ -70,6 +74,7 @@ All nine share the same monogram pattern, black trim, black handles and strap, a
 
 ## 4. Watch-outs for copy
 
+- **It holds its shape.** The improved version is structured and stands up on its own, so copy can say it holds its shape.
 - **Material is leather.** Baraa confirmed with the supplier that the bag is leather material, not PU, so copy says leather.
 - **Don't call the pattern woven, jacquard or embroidered.** The renders look textured, but the monogram may be printed onto the leather. Check on a real sample before describing it.
 - **Check the renders against a real sample.** The renders show gold-tone hardware, two straps wrapping the body and studs on the base. The supplier image shows a plain bag with neither the wrap straps nor the studs. Only claim what the bag you ship actually has.

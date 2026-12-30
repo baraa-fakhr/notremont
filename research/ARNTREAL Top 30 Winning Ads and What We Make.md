@@ -216,11 +216,11 @@ Square brackets mark facts we need to confirm. Anything said in the first person
 | He points at the glass case | Or three grand, and you're scared to put it on the floor. |
 | The Ascent lands between them | We made the one in the middle. |
 | Close-ups: material, metal, base, inside | \[Material\]. \[Metal hardware\]. \[Litres\], and it stands up on its own. |
-| He picks it up and leaves | A hundred and fifty dollars. Use it every day. |
+| He picks it up and leaves | A hundred and eighty dollars. Use it every day. |
 
 **Other hooks to test:** Your gym bag from high school can retire. / $40 looks it. $3,000 is stupid. So? / I wanted a nice duffel. I had a student budget.
 
-**Before we run it:** confirm the material, hardware, volume and whether it stands up empty.
+**Before we run it:** confirm the hardware and volume. The material is leather, and the improved version stands up on its own.
 
 ### 4. Put it on the floor
 
@@ -247,7 +247,7 @@ Square brackets mark facts we need to confirm. Anything said in the first person
 | He looks behind him | "I'm just here for the gym." |
 | She looks at the bag, then at him | "Of course, sir. The private gym." |
 | A porter reaches for the bag. A guest leans in | Guest: "What do you do?" Him: "I'm a barista." |
-| Close-up of the bag on the desk | Guest: "So how did you get that?" Him: "I paid a hundred and fifty dollars." |
+| Close-up of the bag on the desk | Guest: "So how did you get that?" Him: "I paid a hundred and eighty dollars." |
 | The guest looks at his own suitcase | Text: The Ascent, by Notremont. |
 
 **Other hooks to test:** "Sir, suite guests check in over here." / They thought I owned the hotel. / He came for the treadmill.
@@ -276,7 +276,7 @@ Square brackets mark facts we need to confirm. Anything said in the first person
 - **Round 3, format:** turn the winner into an image ad, a point-of-view clip and a creator version.
 - **Round 4, offer:** winner with the pouch against winner without it.
 
-Judge on purchases and margin per order. A flex hook can pull cheap clicks from people who will not pay $150.
+Judge on purchases and margin per order. A flex hook can pull cheap clicks from people who will not pay $180.
 
 ## All 30 ads
 
