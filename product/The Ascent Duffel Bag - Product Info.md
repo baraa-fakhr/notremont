@@ -10,7 +10,7 @@ The facts here come from the supplier spec sheet and the product renders Baraa s
 
 **One-line description**
 
-A structured monogram duffel in premium PU leather, finished with black leather-look trim and gold-tone hardware. Made for the gym, the weekend away and the longer trip.
+A structured monogram duffel in premium leather, finished with black leather trim and gold-tone hardware. Made for the gym, the weekend away and the longer trip.
 
 **Short description**
 
@@ -18,8 +18,8 @@ The Ascent is the duffel you grab when you don't want to think about it. A clean
 
 **Features**
 
-- **Premium PU leather that holds its shape.** High-grade PU leather that resists creasing, so the bag looks as sharp on day five as it did when you packed it.
-- **Comfortable to carry.** Rolled PU leather top handles and matching trim give it a firm, comfortable grip and a finished look.
+- **Premium leather that holds its shape.** High-grade leather that resists creasing, so the bag looks as sharp on day five as it did when you packed it.
+- **Comfortable to carry.** Rolled leather top handles and matching trim give it a firm, comfortable grip and a finished look.
 - **One roomy main compartment.** Space for a change of clothes, your wash bag, sunglasses and the rest, with no fiddly pockets to dig through.
 - **Carry it your way.** A detachable, adjustable shoulder strap with metal clips for hands-free carrying.
 - **Built to last.** A smooth metal zip, metal buckles and reinforced strap fixings.
@@ -37,12 +37,12 @@ The Ascent is the duffel you grab when you don't want to think about it. A clean
 | Spec | Detail |
 |---|---|
 | Product | The Ascent Duffel Bag |
-| Material | High-grade PU leather |
+| Material | High-grade leather (confirmed with the supplier) |
 | Size | 19 × 10.5 × 8 in (48 × 27 × 20 cm), L × H × D |
 | Compartments | 1 main compartment |
 | Closure | Metal zip along the top |
 | Carry options | 2 top handles, plus a detachable adjustable shoulder strap with metal clips |
-| Handles and trim | PU leather top handles and binding |
+| Handles and trim | Leather top handles and binding |
 | Hardware | Metal zip, buckles and clips (gold-tone in the renders) |
 | Use | Gym, overnight, short and long trips |
 | Care | Wipe gently with a cloth |
@@ -70,8 +70,8 @@ All nine share the same monogram pattern, black trim, black handles and strap, a
 
 ## 4. Watch-outs for copy
 
-- **Say PU leather or vegan leather, never "genuine leather" or plain "leather".** The supplier image labels it "Leather Material", but the spec says PU leather.
-- **Don't call the pattern woven, jacquard or embroidered.** The renders look textured, but the bag is PU leather, so the monogram is most likely printed. Check on a real sample before describing it.
+- **Material is leather.** Baraa confirmed with the supplier that the bag is leather material, not PU, so copy says leather. The supplier's written spec (section 5) still says PU leather; go by the confirmation, not that text.
+- **Don't call the pattern woven, jacquard or embroidered.** The renders look textured, but the monogram may be printed onto the leather. Check on a real sample before describing it.
 - **Check the renders against a real sample.** The renders show gold-tone hardware, two straps wrapping the body and studs on the base. The supplier image shows a plain bag with neither the wrap straps nor the studs. Only claim what the bag you ship actually has.
 - **Carry-on size.** 19 × 10.5 × 8 in fits inside common US carry-on limits (around 22 × 14 × 9 in), but airline rules differ. Check before using "carry-on friendly" in an ad.
 - **No waterproof claims.** The supplier doesn't claim water resistance.
@@ -79,6 +79,8 @@ All nine share the same monogram pattern, black trim, black handles and strap, a
 ---
 
 ## 5. Supplier text (raw)
+
+Kept word for word as the supplier wrote it. Its "PU leather" is out of date: the supplier has since confirmed the bag is leather material.
 
 > Constructed with premium details for ultimate comfort, this travel bag is suitable for many occasions, such as gym and short-term or long-term travel.
 >
