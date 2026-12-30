@@ -10,7 +10,7 @@ Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 
 |---|---|
 | Concept | Locked |
 | Hooks | Locked, 30/12/2026 |
-| Body | Beat-by-beat optimisation in progress |
+| Body | Beat-by-beat optimisation in progress. Beat 2 locked |
 | Production check | Not started |
 
 ## Locked hooks (0.0–4.0s)
@@ -18,6 +18,19 @@ Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 
 1. I bought an affordable designer duffel online in 2027, and it's fucking awesome.
 2. I bought an affordable designer gym bag online in 2027, and it's fucking awesome.
 3. I finally bought an affordable designer duffel online, and it's fucking awesome.
+
+## Locked body beats
+
+**Beat 2 · Value stack (4.0–10.1s)**, locked 30/12/2026
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 4.0–5.4 | It's got its own monogram, | Hand lifts the bag out of its shipping box, monogram facing camera |
+| 5.4–7.3 | and up close it's actually leather | Hand runs across the body, close enough to see the leather |
+| 7.3–8.5 | with a metal zip | Extreme close-up of the metal zip pull and strap clips |
+| 8.5–10.1 | and leather handles and a clip-on strap | Hand lifts the bag by its shoulder strap, swinging |
+
+Why: "looks like a designer print" made it sound like a dupe. "Its own monogram" is a brand signal, like "custom hardware" in the winner. There is no branded packaging, so the winner's packaging opener can't be used. Check: the reverse image search on the pattern must come back clean before "its own monogram" runs.
 
 ## Body: current draft (before optimisation)
 
