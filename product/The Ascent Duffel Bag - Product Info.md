@@ -70,7 +70,7 @@ All nine share the same monogram pattern, black trim, black handles and strap, a
 
 ## 4. Watch-outs for copy
 
-- **Material is leather.** Baraa confirmed with the supplier that the bag is leather material, not PU, so copy says leather. The supplier's written spec (section 5) still says PU leather; go by the confirmation, not that text.
+- **Material is leather.** Baraa confirmed with the supplier that the bag is leather material, not PU, so copy says leather.
 - **Don't call the pattern woven, jacquard or embroidered.** The renders look textured, but the monogram may be printed onto the leather. Check on a real sample before describing it.
 - **Check the renders against a real sample.** The renders show gold-tone hardware, two straps wrapping the body and studs on the base. The supplier image shows a plain bag with neither the wrap straps nor the studs. Only claim what the bag you ship actually has.
 - **Carry-on size.** 19 × 10.5 × 8 in fits inside common US carry-on limits (around 22 × 14 × 9 in), but airline rules differ. Check before using "carry-on friendly" in an ad.
@@ -80,12 +80,12 @@ All nine share the same monogram pattern, black trim, black handles and strap, a
 
 ## 5. Supplier text (raw)
 
-Kept word for word as the supplier wrote it. Its "PU leather" is out of date: the supplier has since confirmed the bag is leather material.
+The supplier's text, updated to say leather after the supplier confirmed the material.
 
 > Constructed with premium details for ultimate comfort, this travel bag is suitable for many occasions, such as gym and short-term or long-term travel.
 >
-> - Made of New high-grade PU leather, not easily wrinkled.
-> - Features PU leather top handle and binding for comfortable carrying.
+> - Made of New high-grade leather, not easily wrinkled.
+> - Features leather top handle and binding for comfortable carrying.
 > - One main compartment, big enough to bring clothing, cosmetic bag, sunglasses, etc.
 > - Come with adjustable shoulder strap with metal clips.
 > - Suitable for workout and short-term or long-term travel.
