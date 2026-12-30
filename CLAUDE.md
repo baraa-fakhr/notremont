@@ -6,7 +6,7 @@ Read this at the start of every session and follow it.
 
 Everything Claude needs to write NOTREMONT video ads, static ads and native ads, and the rules it has learned from Baraa's feedback. It follows the same layout and workflow as the Estella repo (`baraa-fakhr/estella-gout`). Don't mix NOTREMONT research or rules with Estella's or Glinur's.
 
-**Product:** not filled in yet. Add one line here (product, who it's for, the problem it solves) once it's decided.
+**Product:** The Ascent Duffel Bag, a monogram PU leather duffel in 9 colourways (see `product/The Ascent Duffel Bag - Product Info.md`). Who it's for and the problem it solves: not decided yet. Add them here once they are.
 
 | Folder | What's in it |
 |---|---|
