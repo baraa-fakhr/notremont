@@ -10,7 +10,7 @@ Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 
 |---|---|
 | Concept | Locked |
 | Hooks | Locked, 30/12/2026 |
-| Body | Beat-by-beat optimisation in progress. Beats 2–9 locked |
+| Body | Locked, 31/12/2026 |
 | Production check | Not started |
 
 ## Locked hooks (0.0–4.0s)
@@ -94,31 +94,47 @@ Why: "buying" went back to the winner's "finding". It answers Beat 7's "they all
 
 Why: Baraa chose New Year's as the event. Like the winner's Black Friday, it's a dated event everyone knows. "Doing a huge offer" became "running a huge deal" because that's how people say it. Onyx and Charcoal looked like the same bag twice, so the pair is one dark and one light (swap Sky for whichever light colour we stock). The offer is $180 for two bags and has no deadline. The New Year's line goes out of date in January, so plan a version with a different event line to keep the ad running.
 
-## Body: current draft (before optimisation)
+**Beat 10 · Sign-off (36.1–37.7s)**, locked 31/12/2026
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 36.1–37.7 | Yeah, this is Notremont. | Final pan across the bags |
+
+Why: the winner's line with the brand name swapped. The brand comes last, as an offhand confirmation.
+
+## Final script (37.7s)
+
+Use one of the three locked hooks for 0.0–4.0. The body is the same for all three.
 
 | Time | Beat | Voiceover | On screen |
 |---|---|---|---|
-| 4.0–5.4 | 2 Value stack | It looks like a designer print, | Hand lifts the bag out of the packaging we ship it in |
-| 5.4–7.3 | 2 | but up close it's actually leather | Hand runs across the body, close enough to see the leather |
+| 0.0–1.5 | 1 Hook | I bought an affordable designer duffel | Warm light-leak transition onto the bag sitting on a white bed |
+| 1.5–3.0 | 1 | online in 2027, and it's | Close-up of the bag on the bed, monogram and metal zip pull |
+| 3.0–4.0 | 1 | fucking awesome. | The bag on the bed, wider angle |
+| 4.0–5.4 | 2 Value stack | It's got its own monogram, | Hand lifts the bag out of its shipping box, monogram facing camera |
+| 5.4–7.3 | 2 | and up close it's actually leather | Hand runs across the body, close enough to see the leather |
 | 7.3–8.5 | 2 | with a metal zip | Extreme close-up of the metal zip pull and strap clips |
-| 8.5–10.1 | 2 | and leather handles and a clip-on strap. | Hand lifts the bag by its shoulder strap, swinging |
-| 10.1–11.3 | 3 Price drop | for like a hundred and eighty bucks. | Hand in a cream knit sleeve grips the leather handles |
+| 8.5–10.1 | 2 | and leather handles and a clip-on strap | Hand lifts the bag by its shoulder strap, swinging |
+| 10.1–11.3 | 3 Price drop | for under two hundred bucks. | Close-up of a hand in a cream knit sleeve gripping the leather handles |
 | 11.3–12.8 | 4 Confessed objection | At first, I thought it'd feel cheap | Hand lifts the bag off the bed |
 | 12.8–13.8 | 4 | because of the price, but the moment | Hand runs along the zip |
-| 13.8–15.8 | 5 The turn | I held it, I finally understood why | Well-dressed guy swings it onto his shoulder outside a city shopfront |
-| 15.8–17.3 | 5 | these bags are all over my feed. | Same guy, the bag on his shoulder, turning |
-| 17.3–19.8 | 6 Sensory proof | The leather feels solid, it holds its shape, | The bag standing up on its own on the bed, then the handle in an open palm |
-| 19.8–22.9 | 6 | and somehow it looks expensive without wrecking your wallet. | The bag in an open car boot beside a suitcase, then a close-up |
-| 22.9–25.2 | 7 The enemy | Honestly, man, gym bags nowadays either cost way | Hand lifts the bag from the bed (wider shot) |
-| 25.2–26.9 | 7 | too much, or they all look the same. | Black-and-white inset clips of plain gym bags, no logos |
-| 26.9–29.7 | 8 Emotional payoff | But this, this actually made buying a bag fun again. | Warm light leak, hands unzip it: gym clothes, wash bag, sunglasses |
-| 29.7–30.9 | 9 Offer | And for the launch, | Two colourways side by side on the bed |
-| 30.9–32.6 | 9 | they're doing a huge offer. | Top-down shot of every colourway we stock on concrete |
-| 32.6–36.1 | 9 | If you buy a bag, you get a second bag completely for free. | Slow pans across the bags |
-| 36.1–37.7 | 10 Sign-off | Yeah, this is Notremont. | Final pan |
+| 13.8–15.8 | 5 The turn | I held it, I finally understood why | Guy in a plain black jacket swings it onto his shoulder by the strap outside a city shopfront |
+| 15.8–17.3 | 5 | people hype these bags up. | Same guy, the bag on his shoulder, turning |
+| 17.3–19.8 | 6 Sensory proof | The leather feels solid, it stands up on its own, | The bag standing up on its own on the bed, then a close-up of the handle resting in an open palm |
+| 19.8–22.9 | 6 | and somehow it looks expensive without wrecking your wallet. | The bag in an open car boot beside a suitcase, then a close-up of it |
+| 22.9–25.2 | 7 The enemy | Honestly, man, duffel bags nowadays either cost way | Hand lifts the bag from the bed (wider shot) |
+| 25.2–26.9 | 7 | too much, or they all look the same. | Black-and-white small inset clips of plain duffels on a black screen, no logos visible |
+| 26.9–29.7 | 8 Emotional payoff | But this, this actually made finding a bag fun again. | Warm light-leak transition, then hands unzip the bag on the bed and show gym clothes, a wash bag and sunglasses inside |
+| 29.7–30.9 | 9 Offer | And for New Year's, | Two colourways side by side on the bed: Onyx and Sky |
+| 30.9–32.6 | 9 | they're running a huge deal. | Top-down shot of every colourway we stock, laid out on a concrete floor |
+| 32.6–36.1 | 9 | If you buy a bag, you get a second bag completely for free. | Slow pans across the rows of bags |
+| 36.1–37.7 | 10 Sign-off | Yeah, this is Notremont. | Final pan across the bags |
 
 ## Checks before production
 
 - The voiceover must be someone who has actually held the bag. First-person lines have to be true for the person saying them.
-- Only show packaging, hardware colour and colourways that we actually ship.
+- Reverse image search the pattern and shape. "Its own monogram" can only run if the search comes back clean.
+- Only show packaging, hardware colour and colourways that we actually ship. There is no branded packaging, so show a plain shipping box. Swap Sky for whichever light colourway we stock.
+- Agree how "Notremont" is pronounced before recording, and say it clearly.
+- The New Year's line goes out of date in January. Plan a version with a different event line to keep the ad running.
 - No countdowns. The offer has no deadline in the script.
