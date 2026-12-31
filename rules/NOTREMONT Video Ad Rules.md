@@ -32,6 +32,6 @@ SOURCE: Bro-to-Bro Double Drop chat, 31/12/2026
 V-03 · The reason for the deal is New Year's
 RULE: When a script gives a reason for the buy one, get one free deal, the reason is New Year's. Don't make up another one (a launch celebration, a birthday, clearing stock).
 WHY: Baraa chose New Year's as the event for the offer, and every script uses it (01-i1, 02-i1, 03-i1). A different reason in each ad makes the same deal look made up.
-❌ "…who just launched and decided to celebrate with a buy one, get one free deal."
-✅ "…who just launched and decided to celebrate New Year's with a buy one, get one free deal."
+❌ "…who decided to celebrate with a buy one, get one free deal." (a launch celebration)
+✅ "…who decided to celebrate New Year's with a buy one, get one free deal."
 SOURCE: Too-Good-To-Be-True Tip-Off chat, 31/12/2026
