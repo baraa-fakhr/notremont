@@ -10,7 +10,7 @@ Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 
 |---|---|
 | Concept | Locked |
 | Hooks | Locked, 30/12/2026 |
-| Body | Beat-by-beat optimisation in progress. Beats 2–4 locked |
+| Body | Beat-by-beat optimisation in progress. Beats 2–5 locked |
 | Production check | Not started |
 
 ## Locked hooks (0.0–4.0s)
@@ -48,6 +48,15 @@ Why: "like" made a buyer sound unsure what he paid. "Under two hundred" makes th
 | 12.8–13.8 | because of the price, but the moment | Hand runs along the zip |
 
 Why: kept word for word from the winner. It names the "cheap product with good ads" doubt right after the price, ties the doubt to the price rather than the bag, and "feel" sets up the touch payoff in Beat 5.
+
+**Beat 5 · The turn (13.8–17.3s)**, locked 31/12/2026
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 13.8–15.8 | I held it, I finally understood why | Guy in a plain black jacket swings it onto his shoulder by the strap outside a city shopfront |
+| 15.8–17.3 | people hype these bags up. | Same guy, the bag on his shoulder, turning |
+
+Why: "all over my feed" pointed to ads, which sceptics call out ("Good Marketing", 75 likes), and holding the bag can't explain why it's in your feed. "People hype these bags up" is social proof from people who own these bags, and it's about the category, not a claim about Notremont. In the shot he wears it over the shoulder (answers the purse doubt) and dresses simply so the bag stands out.
 
 ## Body: current draft (before optimisation)
 
