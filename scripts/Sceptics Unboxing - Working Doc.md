@@ -10,7 +10,7 @@ Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 
 |---|---|
 | Concept | Locked |
 | Hooks | Locked, 30/12/2026 |
-| Body | Beat-by-beat optimisation in progress. Beats 2–8 locked |
+| Body | Beat-by-beat optimisation in progress. Beats 2–9 locked |
 | Production check | Not started |
 
 ## Locked hooks (0.0–4.0s)
@@ -83,6 +83,16 @@ Why: "gym bags cost way too much" is easy to argue with ("Just buy some Nike or 
 | 26.9–29.7 | But this, this actually made finding a bag fun again. | Warm light-leak transition, then hands unzip the bag on the bed and show gym clothes, a wash bag and sunglasses inside |
 
 Why: "buying" went back to the winner's "finding". It answers Beat 7's "they all look the same", which is a problem with the search, and it's the customers' word ("can never find something that feels right"). The contents shown are only items the spec lists.
+
+**Beat 9 · Offer (29.7–36.1s)**, locked 31/12/2026
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 29.7–30.9 | And for New Year's, | Two colourways side by side on the bed: Onyx and Sky |
+| 30.9–32.6 | they're running a huge deal. | Top-down shot of every colourway we stock, laid out on a concrete floor |
+| 32.6–36.1 | If you buy a bag, you get a second bag completely for free. | Slow pans across the rows of bags |
+
+Why: Baraa chose New Year's as the event. Like the winner's Black Friday, it's a dated event everyone knows. "Doing a huge offer" became "running a huge deal" because that's how people say it. Onyx and Charcoal looked like the same bag twice, so the pair is one dark and one light (swap Sky for whichever light colour we stock). The offer is $180 for two bags and has no deadline. The New Year's line goes out of date in January, so plan a version with a different event line to keep the ad running.
 
 ## Body: current draft (before optimisation)
 
