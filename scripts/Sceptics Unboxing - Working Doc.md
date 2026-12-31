@@ -10,7 +10,7 @@ Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 
 |---|---|
 | Concept | Locked |
 | Hooks | Locked, 30/12/2026 |
-| Body | Beat-by-beat optimisation in progress. Beats 2–6 locked |
+| Body | Beat-by-beat optimisation in progress. Beats 2–7 locked |
 | Production check | Not started |
 
 ## Locked hooks (0.0–4.0s)
@@ -66,6 +66,15 @@ Why: "all over my feed" pointed to ads, which sceptics call out ("Good Marketing
 | 19.8–22.9 | and somehow it looks expensive without wrecking your wallet. | The bag in an open car boot beside a suitcase, then a close-up of it |
 
 Why: "it holds its shape" was a summary. "It stands up on its own" can be seen in the shot as it's said, and answers the "it always leans like it's about to topple over" complaint. "Looks expensive" is a 5-star review word for word and avoids "luxury quality", which is on the avoid list.
+
+**Beat 7 · The enemy (22.9–26.9s)**, locked 31/12/2026
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 22.9–25.2 | Honestly, man, duffel bags nowadays either cost way | Hand lifts the bag from the bed (wider shot) |
+| 25.2–26.9 | too much, or they all look the same. | Black-and-white small inset clips of plain duffels on a black screen, no logos visible |
+
+Why: "gym bags cost way too much" is easy to argue with ("Just buy some Nike or under armour bag if it's only for gym for $50", 28 likes). With "duffel bags" both halves are true: luxury duffels cost thousands and generic ones look alike. It matches the winner and Hooks 1 and 3. "They all look the same" is from customer quotes and is more concrete than the winner's "soulless".
 
 ## Body: current draft (before optimisation)
 
