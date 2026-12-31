@@ -10,7 +10,7 @@ Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 
 |---|---|
 | Concept | Locked |
 | Hooks | Locked, 30/12/2026 |
-| Body | Beat-by-beat optimisation in progress. Beats 2–5 locked |
+| Body | Beat-by-beat optimisation in progress. Beats 2–6 locked |
 | Production check | Not started |
 
 ## Locked hooks (0.0–4.0s)
@@ -57,6 +57,15 @@ Why: kept word for word from the winner. It names the "cheap product with good a
 | 15.8–17.3 | people hype these bags up. | Same guy, the bag on his shoulder, turning |
 
 Why: "all over my feed" pointed to ads, which sceptics call out ("Good Marketing", 75 likes), and holding the bag can't explain why it's in your feed. "People hype these bags up" is social proof from people who own these bags, and it's about the category, not a claim about Notremont. In the shot he wears it over the shoulder (answers the purse doubt) and dresses simply so the bag stands out.
+
+**Beat 6 · Sensory proof (17.3–22.9s)**, locked 31/12/2026
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 17.3–19.8 | The leather feels solid, it stands up on its own, | The bag standing up on its own on the bed, then a close-up of the handle resting in an open palm |
+| 19.8–22.9 | and somehow it looks expensive without wrecking your wallet. | The bag in an open car boot beside a suitcase, then a close-up of it |
+
+Why: "it holds its shape" was a summary. "It stands up on its own" can be seen in the shot as it's said, and answers the "it always leans like it's about to topple over" complaint. "Looks expensive" is a 5-star review word for word and avoids "luxury quality", which is on the avoid list.
 
 ## Body: current draft (before optimisation)
 
