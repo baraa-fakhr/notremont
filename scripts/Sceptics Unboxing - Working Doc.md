@@ -10,7 +10,7 @@ Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 
 |---|---|
 | Concept | Locked |
 | Hooks | Locked, 30/12/2026 |
-| Body | Beat-by-beat optimisation in progress. Beats 2–7 locked |
+| Body | Beat-by-beat optimisation in progress. Beats 2–8 locked |
 | Production check | Not started |
 
 ## Locked hooks (0.0–4.0s)
@@ -75,6 +75,14 @@ Why: "it holds its shape" was a summary. "It stands up on its own" can be seen i
 | 25.2–26.9 | too much, or they all look the same. | Black-and-white small inset clips of plain duffels on a black screen, no logos visible |
 
 Why: "gym bags cost way too much" is easy to argue with ("Just buy some Nike or under armour bag if it's only for gym for $50", 28 likes). With "duffel bags" both halves are true: luxury duffels cost thousands and generic ones look alike. It matches the winner and Hooks 1 and 3. "They all look the same" is from customer quotes and is more concrete than the winner's "soulless".
+
+**Beat 8 · Emotional payoff (26.9–29.7s)**, locked 31/12/2026
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 26.9–29.7 | But this, this actually made finding a bag fun again. | Warm light-leak transition, then hands unzip the bag on the bed and show gym clothes, a wash bag and sunglasses inside |
+
+Why: "buying" went back to the winner's "finding". It answers Beat 7's "they all look the same", which is a problem with the search, and it's the customers' word ("can never find something that feels right"). The contents shown are only items the spec lists.
 
 ## Body: current draft (before optimisation)
 
