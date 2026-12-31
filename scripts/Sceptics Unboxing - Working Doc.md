@@ -10,7 +10,7 @@ Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 
 |---|---|
 | Concept | Locked |
 | Hooks | Locked, 30/12/2026 |
-| Body | Beat-by-beat optimisation in progress. Beats 2–3 locked |
+| Body | Beat-by-beat optimisation in progress. Beats 2–4 locked |
 | Production check | Not started |
 
 ## Locked hooks (0.0–4.0s)
@@ -39,6 +39,15 @@ Why: "looks like a designer print" made it sound like a dupe. "Its own monogram"
 | 10.1–11.3 | for under two hundred bucks. | Close-up of a hand in a cream knit sleeve gripping the leather handles |
 
 Why: "like" made a buyer sound unsure what he paid. "Under two hundred" makes the price sound small, the way "barely over a hundred" did in the winner, and avoids reading out the exact price, which started arguments under ARNTREAL's ads. The price is $180.
+
+**Beat 4 · Confessed objection (11.3–13.8s)**, locked 31/12/2026
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 11.3–12.8 | At first, I thought it'd feel cheap | Hand lifts the bag off the bed |
+| 12.8–13.8 | because of the price, but the moment | Hand runs along the zip |
+
+Why: kept word for word from the winner. It names the "cheap product with good ads" doubt right after the price, ties the doubt to the price rather than the bag, and "feel" sets up the touch payoff in Beat 5.
 
 ## Body: current draft (before optimisation)
 
