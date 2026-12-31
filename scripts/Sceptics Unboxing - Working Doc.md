@@ -10,7 +10,7 @@ Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 
 |---|---|
 | Concept | Locked |
 | Hooks | Locked, 30/12/2026 |
-| Body | Beat-by-beat optimisation in progress. Beat 2 locked |
+| Body | Beat-by-beat optimisation in progress. Beats 2–3 locked |
 | Production check | Not started |
 
 ## Locked hooks (0.0–4.0s)
@@ -31,6 +31,14 @@ Voiceover and b-roll video ad, about 38 seconds. It is modelled on ARNTREAL #28 
 | 8.5–10.1 | and leather handles and a clip-on strap | Hand lifts the bag by its shoulder strap, swinging |
 
 Why: "looks like a designer print" made it sound like a dupe. "Its own monogram" is a brand signal, like "custom hardware" in the winner. There is no branded packaging, so the winner's packaging opener can't be used. Check: the reverse image search on the pattern must come back clean before "its own monogram" runs.
+
+**Beat 3 · Price drop (10.1–11.3s)**, locked 31/12/2026
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 10.1–11.3 | for under two hundred bucks. | Close-up of a hand in a cream knit sleeve gripping the leather handles |
+
+Why: "like" made a buyer sound unsure what he paid. "Under two hundred" makes the price sound small, the way "barely over a hundred" did in the winner, and avoids reading out the exact price, which started arguments under ARNTREAL's ads. The price is $180.
 
 ## Body: current draft (before optimisation)
 
